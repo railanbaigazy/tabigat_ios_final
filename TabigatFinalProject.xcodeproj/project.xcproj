@@ -10,7 +10,19 @@
       "Base",
     ],
   },
+  "packages": [
+    {
+      "kind": "remote",
+      "repository": "https://github.com/onevcat/Kingfisher.git",
+      "version": {
+        "up-to-next-major-version": "8.17.1",
+      },
+    },
+  ],
   "files": [
+    { "path": "README.md", "target-membership": [ "TabigatFinalProject/resources" ] },
+    { "kind": "folder", "path": "Screenshots", "target-membership": [ "TabigatFinalProject" ] },
+    { "path": ".gitignore", "target-membership": [ "TabigatFinalProject/resources" ] },
     {
       "kind": "folder",
       "path": "TabigatFinalProject",
@@ -44,6 +56,13 @@
         "frameworks",
         "resources",
       ],
+      "package-product-members": [
+        {
+          "package": "Kingfisher",
+          "product-name": "Kingfisher",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
       "build-settings": {
         "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
         "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
@@ -51,6 +70,7 @@
         "CURRENT_PROJECT_VERSION": "1",
         "GENERATE_INFOPLIST_FILE": "YES",
         "INFOPLIST_FILE": "TabigatFinalProject/Info.plist",
+        "INFOPLIST_KEY_CFBundleDisplayName": "Tabiğat.kz",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
         "INFOPLIST_KEY_UILaunchStoryboardName": "LaunchScreen",
         "INFOPLIST_KEY_UIMainStoryboardFile": "Main",

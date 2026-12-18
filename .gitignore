@@ -1,0 +1,15 @@
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+.build/
+.swiftpm/
+
+.DS_Store
+
